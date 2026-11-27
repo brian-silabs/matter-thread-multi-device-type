@@ -1,0 +1,17 @@
+---
+workspace_name: "matter_thread_soc_thermostat_series_2_internal_freertos"
+label: "Matter Thread - SoC Thermostat with internal Bootloader FreeRTOS"
+quality: "production"
+package: "matter"
+description: "Demonstrates a sample implementation of a Matter over Thread thermostat\
+  \ app with internal bootloader"
+project:
+- id: "application"
+  path: "matter_thread_soc_thermostat_freertos/matter_thread_soc_thermostat_freertos.slcp"
+  output: "matter_thread_soc_thermostat_freertos"
+- id: "bootloader"
+  path: "matter_bootloader_internal_series_2/matter_bootloader_internal_series_2.slcp"
+  output: "matter_bootloader_internal_series_2"
+post_build:
+  profile: ""
+  path: "matter_thread_soc_thermostat_series_2_internal_freertos.slpb"

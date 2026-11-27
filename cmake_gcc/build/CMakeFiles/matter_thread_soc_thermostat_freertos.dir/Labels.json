@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/CMakeFiles/matter_thread_soc_thermostat_freertos-base"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/CMakeFiles/matter_thread_soc_thermostat_freertos-(CONFIG).rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/CMakeFiles/(CONFIG)/matter_thread_soc_thermostat_freertos-complete.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_thread_soc_thermostat_freertos-prefix/src/matter_thread_soc_thermostat_freertos-stamp/(CONFIG)/matter_thread_soc_thermostat_freertos-build.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_thread_soc_thermostat_freertos-prefix/src/matter_thread_soc_thermostat_freertos-stamp/(CONFIG)/matter_thread_soc_thermostat_freertos-configure.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_thread_soc_thermostat_freertos-prefix/src/matter_thread_soc_thermostat_freertos-stamp/(CONFIG)/matter_thread_soc_thermostat_freertos-download.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_thread_soc_thermostat_freertos-prefix/src/matter_thread_soc_thermostat_freertos-stamp/(CONFIG)/matter_thread_soc_thermostat_freertos-install.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_thread_soc_thermostat_freertos-prefix/src/matter_thread_soc_thermostat_freertos-stamp/(CONFIG)/matter_thread_soc_thermostat_freertos-mkdir.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_thread_soc_thermostat_freertos-prefix/src/matter_thread_soc_thermostat_freertos-stamp/(CONFIG)/matter_thread_soc_thermostat_freertos-patch.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_thread_soc_thermostat_freertos-prefix/src/matter_thread_soc_thermostat_freertos-stamp/(CONFIG)/matter_thread_soc_thermostat_freertos-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"matter_thread_soc_thermostat_freertos"
+		],
+		"name" : "matter_thread_soc_thermostat_freertos"
+	}
+}

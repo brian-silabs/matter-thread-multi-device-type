@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/CMakeFiles/matter_bootloader_internal_series_2-base"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/CMakeFiles/matter_bootloader_internal_series_2-(CONFIG).rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/CMakeFiles/(CONFIG)/matter_bootloader_internal_series_2-complete.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_bootloader_internal_series_2-prefix/src/matter_bootloader_internal_series_2-stamp/(CONFIG)/matter_bootloader_internal_series_2-build.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_bootloader_internal_series_2-prefix/src/matter_bootloader_internal_series_2-stamp/(CONFIG)/matter_bootloader_internal_series_2-configure.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_bootloader_internal_series_2-prefix/src/matter_bootloader_internal_series_2-stamp/(CONFIG)/matter_bootloader_internal_series_2-download.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_bootloader_internal_series_2-prefix/src/matter_bootloader_internal_series_2-stamp/(CONFIG)/matter_bootloader_internal_series_2-install.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_bootloader_internal_series_2-prefix/src/matter_bootloader_internal_series_2-stamp/(CONFIG)/matter_bootloader_internal_series_2-mkdir.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_bootloader_internal_series_2-prefix/src/matter_bootloader_internal_series_2-stamp/(CONFIG)/matter_bootloader_internal_series_2-patch.rule"
+		},
+		{
+			"file" : "/Users/brrodrig/dev_work/matter_thread_soc_thermostat_series_2_internal_freertos/cmake_gcc/build/matter_bootloader_internal_series_2-prefix/src/matter_bootloader_internal_series_2-stamp/(CONFIG)/matter_bootloader_internal_series_2-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"matter_bootloader_internal_series_2"
+		],
+		"name" : "matter_bootloader_internal_series_2"
+	}
+}
